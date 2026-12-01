@@ -15,4 +15,5 @@ Try the app here:
 > If you used the app in that period, re-upload your files to get corrected labels. The app now runs the 8-feature model from the paper, and checks the model's expected features when it starts. My apologies for the error. Please get in touch if you have questions.
 
 For details or to cite, please refer to:
-Bang, J. Y., Kachergis, G., Weisleder, A., and Marchman, V. A. (in revision). Evaluating the feasibility of an automated classifier for target-child-directed speech from LENA recordings. 
+
+Bang, J. Y., Kachergis, G., Weisleder, A., & Marchman, V. A. (2023). An automated classifier for periods of sleep and target-child-directed speech from LENA recordings. *Language Development Research, 3*(1), 211–248. [https://doi.org/10.34842/xmrq-er43](https://doi.org/10.34842/xmrq-er43)
