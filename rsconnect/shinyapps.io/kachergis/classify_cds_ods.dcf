@@ -5,8 +5,5 @@ account: kachergis
 server: shinyapps.io
 hostUrl: https://api.shinyapps.io/v1
 appId: 6843873
-bundleId: 8391398
+bundleId: 12835850
 url: https://kachergis.shinyapps.io/classify_cds_ods/
-asMultiple: FALSE
-asStatic: FALSE
-ignoredFiles: .gitattributes|example_data/data_example_for_classifier.csv|LENA Export (5 Minute)_NEW_LABELS (1).csv|README.md
